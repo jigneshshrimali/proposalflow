@@ -1,0 +1,88 @@
+ProposalFlow — Development Workflow
+=====================================
+
+How to work with Claude on this project:
+
+STEP 1 — Start a new Claude session
+  Open Claude (claude.ai)
+
+STEP 2 — Upload the docs folder
+  Upload all files from your /docs folder:
+  - CLAUDE_RULES.md
+  - CURRENT_STATE.md
+  - NEXT_STEP.md
+  - ARCHITECTURE.md
+  - MVP_SCOPE.md
+  - REQUIREMENTS.md
+  - TASKS.md
+  - POWERSHELL_RULES.md
+
+STEP 3 — Give Claude the start instruction
+  Paste this exactly:
+
+  "You are the lead engineer for ProposalFlow.
+   Read all uploaded files.
+   Follow CLAUDE_RULES.md strictly.
+   Confirm your understanding of the current task from NEXT_STEP.md.
+   Ask for confirmation before writing any code."
+
+STEP 4 — Confirm Claude's understanding
+  Claude will explain:
+  - What phase you are in
+  - What the exact task is
+  - What it will NOT do
+  Reply: "yes, proceed"
+
+STEP 5 — Claude delivers the task
+  Claude will provide:
+  - Complete file contents
+  - Exact PowerShell commands
+  - Verification steps
+
+STEP 6 — You implement locally
+  Follow the PowerShell commands exactly.
+  Run the verification steps.
+  Test manually.
+
+STEP 7 — Update your docs
+  After a task is working:
+  - Check off the task in TASKS.md
+  - Update CURRENT_STATE.md
+  - Update NEXT_STEP.md with the next task
+
+STEP 8 — Repeat from Step 1
+  Start a fresh Claude session for the next task.
+  Upload updated docs.
+
+=====================================
+IMPORTANT RULES
+
+- Never ask Claude to do more than one task at a time
+- Never skip a task — they build on each other
+- Always test before moving to the next task
+- If something breaks, fix it before continuing
+- Keep your /docs folder updated after every task
+
+=====================================
+DOCS FOLDER STRUCTURE
+
+Your project should have a /docs folder:
+
+proposalflow/
+├── docs/
+│   ├── CLAUDE_RULES.md
+│   ├── CURRENT_STATE.md
+│   ├── NEXT_STEP.md
+│   ├── ARCHITECTURE.md
+│   ├── MVP_SCOPE.md
+│   ├── REQUIREMENTS.md
+│   ├── TASKS.md
+│   ├── POWERSHELL_RULES.md
+│   ├── README.md
+│   └── WorkFlow.txt
+├── app/
+├── components/
+└── ...
+
+Upload the entire /docs folder to Claude at the start of each session.
+=====================================
